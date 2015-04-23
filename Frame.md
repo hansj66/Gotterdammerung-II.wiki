@@ -56,6 +56,7 @@ In case you need to do the cutting yourself, it’s best to use a band saw with 
 ## Assemble "A" and "B"
 ###Steps:
 1: Attach one 1000mm profiles to each of the corners in the lower frame.
+
 2: Tighten each of the M8 bolts. Make sure you get a tight fit and that there are no gaps between the brackets and the profiles.
 
 ![parts]( http://www.timeexpander.com/wordpress/wp-content/uploads/P5.jpg)
