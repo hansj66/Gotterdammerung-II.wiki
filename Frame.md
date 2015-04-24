@@ -16,7 +16,7 @@ In case you need to do the cutting yourself, it’s best to use a band saw with 
 ### Parts:
 * 4 x 500mm 4040 profiles.
 * 4 x Angle brackets.
-* 14 t-nuts.
+* 20 t-nuts.
 * 8 washers.
 * 8 M8 16 mm hex head bolts.
 
@@ -26,9 +26,11 @@ In case you need to do the cutting yourself, it’s best to use a band saw with 
 1: Insert T-nuts in the following places:
 
 * Left inner track: 4.
+* Left upper track: 4.
 * Rear inner track: 4.
 * Right inner track: 4.
 * Front inner track: 4.
+* Front upper track: 4.
 
 2: Mount the four corner brackets, using the M8 bolts and washers. Do not tighten the bolts yet.
 
@@ -61,4 +63,49 @@ In case you need to do the cutting yourself, it’s best to use a band saw with 
 
 ![parts]( http://www.timeexpander.com/wordpress/wp-content/uploads/P5.jpg)
 
-Work in progess... Stay tuned...
+## Sub assembly "C" Left Horizontal Strut.
+### Parts:
+* 2 x 500mm 4040 profile
+* 8 x M8 hex head bolts
+* 8 x washers
+* 14 x T-nuts
+* 4 x angle brackets
+
+### Steps
+1. Insert 4 bolts into the slots of the angle brackets. Use washers and mount the T-nuts loosely to the bolts
+1. Insert 3 T-nuts in the inside facing tracks (when mounted) of the profiles.
+1. Mount one bracket on each side of the aluminum profiles. Do not tighten.
+1. Slide a beam betweeen the vertical profiles in the main fram. Leave a 9 cm space between the bottom horisontal profile and the newly inserted profile
+1. Tighten the bolts.
+
+![parts]( http://www.timeexpander.com/wordpress/wp-content/uploads/P6.jpg)
+
+![parts]( http://www.timeexpander.com/wordpress/wp-content/uploads/P7.jpg)
+
+## Sub assembly "D" Right Horizontal Strut.
+### Parts:
+* 2 x 500mm 4040 profile
+* 8 x M8 hex head bolts
+* 8 x washers
+* 15 x T-nuts
+* 4 x angle brackets
+
+### Steps:
+Repeat the steps for "C", but insert 4, instead of 3 T-nuts on the right hand side. 
+The spacing between these profiles and the profiles from "A", should be 455 mm.
+
+![parts]( http://www.timeexpander.com/wordpress/wp-content/uploads/P8.jpg)
+(The Tesla coil in the background can safely be ignored)
+
+## Sub assembly "E" Front and Rear Horizontal Struts.
+### Parts: 
+
+* 2 x 500mm 4040 profile
+* 8 x M8 hex head bolts
+* 8 x washers
+* 15 x T-nuts
+* 4 x angle brackets
+
+### Steps:
+
+Work in progess. Stay tuned. (Temporarily Out of T-nuts...)
