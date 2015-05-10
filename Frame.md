@@ -26,7 +26,7 @@ In case you need to do the cutting yourself, it’s best to use a band saw with 
 1: Insert T-nuts in the following places:
 
 * Left inner track: 4.
-* Left upper track: 4.
+* Left upper track: 2.
 * Rear inner track: 4.
 * Right inner track: 4.
 * Front inner track: 4.
