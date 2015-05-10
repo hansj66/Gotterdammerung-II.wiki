@@ -8,6 +8,6 @@
 ## 6. [Power supplies]
 ## 7. [Electronics]
 ## 8. [Wiring]
-#¤ 9. [Testing and calibration]
+## 9. [Testing and calibration]
 
 (Work in progress. Stay tuned...)
