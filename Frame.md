@@ -75,7 +75,7 @@ In case you need to do the cutting yourself, it’s best to use a band saw with 
 1. Insert 4 bolts into the slots of the angle brackets. Use washers and mount the T-nuts loosely to the bolts
 1. Insert 3 T-nuts in the inside facing tracks (when mounted) of the profiles.
 1. Mount one bracket on each side of the aluminum profiles. Do not tighten.
-1. Slide a beam betweeen the vertical profiles in the main fram. Leave a 9 cm space between the bottom horisontal profile and the newly inserted profile
+1. Slide a beam betweeen the vertical profiles in the main frame. Leave a 9 cm space between the bottom horisontal profile and the newly inserted profile
 1. Tighten the bolts.
 
 ![parts]( http://www.timeexpander.com/wordpress/wp-content/uploads/P6.jpg)
@@ -101,11 +101,26 @@ The spacing between these profiles and the profiles from "A", should be 455 mm.
 ### Parts: 
 
 * 2 x 500mm 4040 profile
-* 8 x M8 hex head bolts
+* 13 x M8 hex head bolts
 * 8 x washers
-* 15 x T-nuts
+* 13 x T-nuts
 * 4 x angle brackets
 
 ### Steps:
+
+1: Attach a T-nut to an M8 bolt and slide this into the inner track of the front left vertical profile. Do this twice.
+2: Attach a T-nut to an M8 bolt and slide this into the inner track of the front right vertical profile.
+ Insert 4 bolts into the slots of the angle brackets. Use washers and mount the T-nuts loosely to the bolts
+3: Mount one bracket on each side of the aluminum profiles. Do not tighten.
+4. Slide a beam betweeen the rear vertical profiles in the main frame. The inserted profile should be at the same level as the upper left and right top horizontal profiles.
+5. Tighten the bolts of the inserted profile.
+6. Slide a beam betweeen the front vertical profiles in the main fram. Leave a 92 cm space between the bottom horisontal profile and the newly inserted profile.
+7. Tighten the bolts.
+8: Attach a T-nut to an M8 bolt and slide this into the inner track of the rear left vertical profile. 
+9: Attach a T-nut to an M8 bolt and slide this into the inner track of the rear right vertical profile.
+10. Attach a black end cap to each of the vertical profiles.
+
+Congratulations ! The frame of your Götterdämmerung II is now complete
+
 
 Work in progess. Stay tuned. (Temporarily Out of T-nuts...)
