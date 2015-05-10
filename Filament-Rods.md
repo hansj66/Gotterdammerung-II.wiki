@@ -2,8 +2,8 @@ You have the option to install one or two racks of filament spools on the Götte
 
 ##Parts
 
-* 2 x ## [Left filament rod bracket](https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/STL/FilamentRodHolder_L.stl)
-* 2 x ## [right filament rod bracket](https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/STL/FilamentRodHolder_R.stl)
+* 2 x [Left filament rod bracket](https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/STL/FilamentRodHolder_L.stl)
+* 2 x [Right filament rod bracket](https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/STL/FilamentRodHolder_R.stl)
 
 XXX: Pictures
 
