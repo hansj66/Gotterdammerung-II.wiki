@@ -17,10 +17,11 @@ nylon or abs
 * Check that you can insert the screws in the power supply mounting holes without feeling any resistance. This is CRITICAL (If you use screws that are too long, you can create a short circuit on the inside of the power supply. This can result in a fire or worse)
 * Mount two brackets on each power supply and use the two free M8 bolts and T-nuts in the lower inside frame to fasten in place.
 
-XXX Picture
+XXX Picture P11, P12, P13
 
 ##Parts (Generic power supplies)
 * 2 x ATX Power supplies
+ 2 x extra t-nuts for each ATX
 
 
 
