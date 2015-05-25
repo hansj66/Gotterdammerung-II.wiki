@@ -2,7 +2,7 @@
 
 ## 1. [Frame](https://github.com/hansj66/Gotterdammerung-II/wiki/Frame)
 ## 2. [Filament Rods](https://github.com/hansj66/Gotterdammerung-II/wiki/Filament-Rods)
-## 3. [Power supplies and relay]
+## 3. [Power supplies and relay] (https://github.com/hansj66/Gotterdammerung-II/wiki/Power-supplies-and-relay)
 ## 4. [Z assembly]
 ## 5. [XY assembly]
 ## 6. [Extruder]
