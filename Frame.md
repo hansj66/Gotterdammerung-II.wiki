@@ -124,4 +124,4 @@ Congratulations ! The frame of your Götterdämmerung II is now complete
 
 ![parts]( http://www.timeexpander.com/wordpress/wp-content/uploads/P9.jpg)
 
-Next step: [Filament Rods](https://github.com/hansj66/Gotterdammerung-II/wiki/Filament-Rods).
+
