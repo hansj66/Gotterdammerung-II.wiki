@@ -31,13 +31,15 @@ These brackets should be printed in a plastic that will not deform if the power 
 * 1 x [ATX Power Mount 2] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production//STL/ATX_Power_Mount_2.stl)
 * 1 x [ATX Power Mount 3] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production//STL/ATX_Power_Mount_3.stl)
 * ATX Power supply
-* 2 x extra T-nuts that has to be inserted in the upper track of one of the bottom aluminium profiles (left, rear or right)
-* M3 bolts
+* 2 x extra T-nuts that has to be inserted in the upper track of one of the bottom aluminium profiles (left or right)
+* 10 x 15mm M3 bolts
+* 2 x 15mm M8 bolts.
 
 ##Steps (ATX)
 
-* Parts 2 & 3 must be mounted on the rear of the ATX supply
-* Mount one ex of part 1 on each side of ATX
+* Parts #2 & #3 must be mounted on the rear of the ATX supply, using two M3 bolts for each part
+* Mount one ex of part #1 on each side of ATX, using 3 M3 bolts for each part
+* Mount the whole assembly between the bottom and middle aluminium profile (left or right)
 
 #Solid State Relay
 
@@ -50,5 +52,4 @@ These brackets should be printed in a plastic that will not deform if the power 
 * Mount the SSR with the two bolts and washers in the left upper track on the bottom left aluminium profile.
 
 ![SSR](http://www.timeexpander.com/wordpress/wp-content/uploads/P13.jpg)
-
 
