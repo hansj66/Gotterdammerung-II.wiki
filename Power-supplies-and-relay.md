@@ -6,7 +6,7 @@ When using ATX supplies, keep in mind that they have to be enabled by grounding 
 * 1 x 24V 15A Generic power supply
 * 1 x 24V 10A Generic power supply
 * 2 x [Generic Power Mount (big) - for 10/15A supply] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Generic_Power_Mount_Big.stl) - or (depending on the type of power supply)
-* 2 x [Generic Power Mount (small) - for lower than 10A generic supply] (https://github.com/hansj66/Gotterdammerung-II/blob/master/production/printed_parts/STL/Generic_Power_Mount_Small.stl)
+* 2 x [Generic Power Mount (small) - for lower than 10A generic supply] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Generic_Power_Mount_Small.stl)
 * 4 x 10mm M4 screws.
 * 3 x 10mm M3 screws.
 * 4 * 15 mm M8 bolts
