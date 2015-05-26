@@ -1,5 +1,3 @@
-You have the option to install one or two racks of filament spools on the Götterdämmerung II. Fully loaded, it will hold 12 one kilo spools of filament.
-
 _**WARNING: 120V/220V line current can be lethal**_. The generic power supply units are not intended as end consumer porducts. If you are not comfortable wiring these yourself, then use one or two ATX power supplies instead. 
 When using ATX supplies, keep in mind that they have to be enabled by grounding the PS_ON pin on the ATX connector. ATX supplies will work nicely, but you will not be able to run / accelerate the stepper motors as fast as with a 24V supply.
 
