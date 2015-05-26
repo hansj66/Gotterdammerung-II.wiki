@@ -22,7 +22,7 @@ These brackets should be printed in a plastic that will not deform if the power 
 
 ![Power supplies](http://www.timeexpander.com/wordpress/wp-content/uploads/P12.jpg)
 
-##Parts (Generic power supplies)
+##Parts (ATX)
 * 2 x ATX Power supplies
 * 2 x extra t-nuts for each ATX (inserted in the upper track in one of the lower aluminium profiles
 
