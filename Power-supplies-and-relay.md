@@ -46,10 +46,9 @@ These brackets should be printed in a plastic that will not deform if the power 
 ##Parts
 * 1 x SSR-25 DD (or equivalent) Solid State Relay
 * 2 x 15mm M8 bolts
-* 2 x M8 washers
-
+* 2 x [Relay Brackets] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Relay_Bracket.stl)
+ 
 ##Steps
-* Mount the SSR with the two bolts and washers in the left upper track on the bottom left aluminium profile.
+* Mount the SSR with the two bolts through the relay brackets in the left upper track on the bottom left aluminium profile.
 
-![SSR](http://www.timeexpander.com/wordpress/wp-content/uploads/P13.jpg)
-
+![SSR](http://www.timeexpander.com/wordpress/wp-content/uploads/P13a.jpg)
