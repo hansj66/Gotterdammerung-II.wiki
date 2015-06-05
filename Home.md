@@ -5,8 +5,8 @@
 ## 3. [Power supplies and relay] (https://github.com/hansj66/Gotterdammerung-II/wiki/Power-supplies-and-relay)
 ## 4. [Display] (https://github.com/hansj66/Gotterdammerung-II/wiki/Display)
 ## 5. [XY assembly] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly)
-## 6. [Z assembly]
-## 7. [Extruder]
+## 6. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder)
+## 7. [Z assembly]
 ## 8. [Electronics]
 ## 9. [Wiring]
 ## 10. [Testing and calibration]
