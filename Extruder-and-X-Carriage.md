@@ -16,7 +16,7 @@
 * Mount the printed X Carriage to the MGN15H carriage on the X-axis, using 4 5-6mm M3 screws.
 * Carefully remove two of the 5mm M3 screws on the front on the stepper motor.
 * Insert the stepper into the X carriage and insert two 16 mm screws instead of the 5 mm ones. Tighten the screws.
-* Attach belt clamps, using 8 M3 16 mm screws. Do not tighten. The long clamp is mounted front and left.
+* Attach belt clamps, using 8 M3 16 mm screws. Do not tighten. Belt clamp 4 (the longest one) is mounted in the front and on the right hand side (your right hand side;)).
 
 ![Steel drive gear](http://www.timeexpander.com/wordpress/wp-content/uploads/P23.jpg)
 ![Stepper motor](http://www.timeexpander.com/wordpress/wp-content/uploads/P24.jpg)
