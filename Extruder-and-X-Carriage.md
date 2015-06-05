@@ -1,4 +1,4 @@
-#Extruder ans X Carriage
+#Extruder and X Carriage
 
 ##Parts (Generic power supplies)
 * 4 x 6 mm M3 screws.
