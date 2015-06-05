@@ -7,8 +7,9 @@
 ## 5. [XY assembly] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly)
 ## 6. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder-and-X-Carriage)
 ## 7. [Z assembly]
-## 8. [Electronics]
-## 9. [Wiring]
-## 10. [Testing and calibration]
+## 8. [Heatbed]
+## 9. [Rumba board, stepper drivers and electronics enclosure]
+## 10. [Wiring]
+## 11. [Testing and calibration]
 
 (Work in progress. Stay tuned...)
