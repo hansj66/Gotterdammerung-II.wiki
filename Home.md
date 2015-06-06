@@ -9,8 +9,12 @@
 ## 7. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder-and-X-Carriage)
 ## 8. [Z assembly]
 ## 9. [Heatbed]
-## 10. [Rumba board, stepper drivers and electronics enclosure]
-## 11. [Wiring]
-## 12. [Testing and calibration]
+## 10. [Hotend]
+## 11. [Belts]
+## 12. [Rumba board and stepper drivers]
+## 13. [Wiring]
+## 14. [Configuring Marlin Firmware]
+## 15. [Z-calibration]
+## 16. [Testing] (https://github.com/hansj66/Gotterdammerung-II/wiki/Testing)
 
 (Work in progress. Stay tuned...)
