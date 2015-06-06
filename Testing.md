@@ -4,5 +4,6 @@ X-direction
 
 Y-direction
 
-Homing
+Initiial positioning Homing directions / reset stand by
 
+Fans running on power on
