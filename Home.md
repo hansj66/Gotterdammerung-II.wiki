@@ -16,5 +16,6 @@
 ## 14. [Configuring Marlin Firmware]
 ## 15. [Z-calibration]
 ## 16. [Testing] (https://github.com/hansj66/Gotterdammerung-II/wiki/Testing)
+## 17. [First print] (https://github.com/hansj66/Gotterdammerung-II/wiki/Printing)
 
 (Work in progress. Stay tuned...)
