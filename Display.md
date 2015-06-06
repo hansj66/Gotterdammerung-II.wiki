@@ -1,6 +1,6 @@
 #Display, SD card and Encoder
 
-##Parts (Generic power supplies)
+##Parts
 * 2 x 16 mm M8 bolts
 * 6 x 16 mm M3 screws.
 * 1 x [Graphic Smart Controller](http://reprap.org/wiki/RepRapDiscount_Full_Graphic_Smart_Controller).
@@ -8,7 +8,7 @@
 * 1 x [Display Back] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Display3.stl)
 * 1 x [Display Mounting Bracket] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Display2.stl)
 
-##Steps (Generic power supplies)
+##Steps
 * Mount the display Bracket to the lower, front aluminium profile, using two M8 bolts
 * Remove encoder button
 * Snap the controller PCB carefully into the rear enclosure.
