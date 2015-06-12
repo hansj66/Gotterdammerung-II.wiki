@@ -46,9 +46,9 @@ Left and right upper profile have to be removed in order to complete these steps
 * Tighten the Y rail brackets on the Y max side.
 * Slide the X rail along the X axis to verify that it can move freely.
 * Stack the bearings and washers on the 30mm M8 bolts in this order: Washer, bearing, washer, washer, bearing, washer.
+* Mount one Y idler block next to each Y carriage block, using 4 20mm M3 screws for each block. Use "Y idler2" on the left hand side and "Y Idler 3" on the right hand side.
 * Mount the M8 bolt with washers and ball bearings to Y-idler 1.
 * Repeat this for the other Y-idler.
-* Mount one Y idler block next to each Y carriage block, using 4 20mm M3 screws for each block. Use "Y idler2" on the left hand side and "Y Idler 3" on the right hand side.
 * Mount the endstop to "Y Idler 3", using two 10mm M3 screws.
 * Mount the four towing chain supports under the X rail, using two 10mm M3 screws for each part.
 
