@@ -25,7 +25,8 @@ Left and right upper profile have to be removed in order to complete these steps
 
 ##Parts
 * 2 x M8 30mm screws.
-* 8 x M3 20mm screws.
+* 8 x M3 25mm or 30mm screws.
+* 8 x M3 lock nuts.
 * 4 x M3 16mm screws.
 * 8 x M3 10mm screws.
 * 1 x 600 mm MGN15H rail and carriage.
@@ -46,7 +47,7 @@ Left and right upper profile have to be removed in order to complete these steps
 * Tighten the Y rail brackets on the Y max side.
 * Slide the X rail along the X axis to verify that it can move freely.
 * Stack the bearings and washers on the 30mm M8 bolts in this order: Washer, bearing, washer, washer, bearing, washer.
-* Mount one Y idler block next to each Y carriage block, using 4 20mm M3 screws for each block. Use "Y idler2" on the left hand side and "Y Idler 3" on the right hand side.
+* Mount one Y idler block next to each Y carriage block, using 4 25mm M3 screws for each block. Use "Y idler2" on the left hand side and "Y Idler 3" on the right hand side. Secure with 4 M3 lock nuts for each block.
 * Mount the M8 bolt with washers and ball bearings to Y-idler 1.
 * Repeat this for the other Y-idler.
 * Mount the endstop to "Y Idler 3", using two 10mm M3 screws.
