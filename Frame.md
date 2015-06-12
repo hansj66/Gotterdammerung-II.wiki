@@ -118,7 +118,7 @@ The spacing between these profiles and the profiles from "A", should be 455 mm.
 * Tighten the bolts.
 * Attach a T-nut to an M8 bolt and slide this into the inner track of the rear left vertical profile. 
 * Attach a T-nut to an M8 bolt and slide this into the inner track of the rear right vertical profile.
-* Attach a black end cap to each of the vertical profiles.
+* Don't attach a black end cap to each of the vertical profiles before you have finished the XY assembly.
 
 Congratulations ! The frame of your Götterdämmerung II is now complete
 
