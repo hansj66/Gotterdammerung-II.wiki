@@ -41,6 +41,8 @@
 * Align ball bearings to the same height as the ball bearings on the Y carriage block.
 
 ![Idler assembly](http://www.timeexpander.com/wordpress/wp-content/uploads/P34.jpg)
+![Left Idler](http://www.timeexpander.com/wordpress/wp-content/uploads/P35.jpg)
+![Right Idler](http://www.timeexpander.com/wordpress/wp-content/uploads/P36.jpg)
 
 
 
