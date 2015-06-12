@@ -52,5 +52,8 @@ Left and right upper profile have to be removed in order to complete these steps
 ![Y carriage block](http://www.timeexpander.com/wordpress/wp-content/uploads/P16.jpg)
 ![Left Y Idler](http://www.timeexpander.com/wordpress/wp-content/uploads/P17.jpg)
 ![TBD](http://www.timeexpander.com/wordpress/wp-content/uploads/P18.jpg)
+![Right Y Idler](http://www.timeexpander.com/wordpress/wp-content/uploads/P31.jpg)
+
+
 ![TBD](http://www.timeexpander.com/wordpress/wp-content/uploads/P19.jpg)
 ![TBD](http://www.timeexpander.com/wordpress/wp-content/uploads/P20.jpg)
