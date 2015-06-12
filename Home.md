@@ -5,17 +5,18 @@
 ## 3. [Power supplies and relay] (https://github.com/hansj66/Gotterdammerung-II/wiki/Power-supplies-and-relay)
 ## 4. [Display] (https://github.com/hansj66/Gotterdammerung-II/wiki/Display)
 ## 5. [Electronics enclosure] (https://github.com/hansj66/Gotterdammerung-II/wiki/Electronics-Enclosure)
-## 6. [XY assembly] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly)
-## 7. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder-and-X-Carriage)
-## 8. [Z assembly]
-## 9. [Heatbed]
-## 10. [Hotend]
-## 11. [Belts]
-## 12. [Rumba board and stepper drivers]
-## 13. [Wiring]
-## 14. [Configuring Marlin Firmware]
-## 15. [Z-calibration]
-## 16. [Testing] (https://github.com/hansj66/Gotterdammerung-II/wiki/Testing)
-## 17. [First print] (https://github.com/hansj66/Gotterdammerung-II/wiki/Printing)
+## 6. [XY assembly - rails] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly)
+## 7. [XY assembly - Stepper Motors and idlers] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly2)
+## 8. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder-and-X-Carriage)
+## 9. [Z assembly]
+## 10. [Heatbed]
+## 11. [Hotend]
+## 12. [Belts]
+## 13. [Rumba board and stepper drivers]
+## 14. [Wiring]
+## 15. [Configuring Marlin Firmware]
+## 16. [Z-calibration]
+## 17. [Testing] (https://github.com/hansj66/Gotterdammerung-II/wiki/Testing)
+## 18. [First print] (https://github.com/hansj66/Gotterdammerung-II/wiki/Printing)
 
 (Work in progress. Stay tuned...)
