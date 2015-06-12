@@ -4,7 +4,7 @@
 * 8 x M3 16mm screws.
 * 8 x M3 20mm screws.
 * 2 x M3 10mm screws.
-* 1 x Makerbot Mechanical End Stop v.1.2.
+* 1 x [Mechanical End Stop](http://www.thingiverse.com/thing:4971).
 * 2 x 500 mm MGN15H rail and carriage 
 * 2 x [Y Carriage block] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Y-Carriage.stl)
 * 4 x [Mounting bracket for Y rail] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Rail_Bracket.stl)
