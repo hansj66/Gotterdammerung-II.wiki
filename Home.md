@@ -6,7 +6,7 @@
 ## 4. [Display] (https://github.com/hansj66/Gotterdammerung-II/wiki/Display)
 ## 5. [Electronics enclosure] (https://github.com/hansj66/Gotterdammerung-II/wiki/Electronics-Enclosure)
 ## 6. [XY assembly - Rails] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly-(Rails))
-## 7. [XY assembly - Stepper Motors and idlers] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly-Stepper-Motors-and-Belt-Idlers)
+## 7. [XY assembly - Stepper Motors and idlers] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly-(Stepper-Motors-and-Belt-Idlers))
 ## 8. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder-and-X-Carriage)
 ## 9. [Z assembly]
 ## 10. [Heatbed]
