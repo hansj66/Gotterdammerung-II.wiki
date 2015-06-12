@@ -20,10 +20,28 @@
 ![Left stepper](http://www.timeexpander.com/wordpress/wp-content/uploads/P33.jpg)
 ![Right stepper](http://www.timeexpander.com/wordpress/wp-content/uploads/P32.jpg)
 
-#X Idlers
+# Idlers
 
 ##Parts
-* X
+* 2 x M8 20mm bolts.
+* 2 x M8 25mm bolts.
+* 2 x M8 30mm bolts.
+* 2 x T-nuts
+* 4 x 22 mm OD 8 mm ID 7mm H ball bearings.
+* 4 x [Washer 1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Washer1.stl)
+* 2 x [Washer 2] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Washer2.stl)
+* 8 x [Washer 3] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Washer3.stl)
+* 1 x [XY Idler Left] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/XY_Idler_Left.stl)
+* 1 x [XY Idler Right] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/XY_Idler_Right.stl)
+* 2 x [Spacer 1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Spacer1.stl)
 
 ##Steps 
-* Y
+* Mount left idler according to picture below. Repeat for right Idler (mirrored). Use one 0,5mm thin Washer 2 on both sides of each ball bearing.
+* mount idlers on the inner track on the left and right vertical aluminium profile (track facing forward).
+* Align ball bearings to the same height as the ball bearings on the Y carriage block.
+
+![Idler assembly](http://www.timeexpander.com/wordpress/wp-content/uploads/P34.jpg)
+
+
+
+
