@@ -3,6 +3,8 @@
 ##Parts
 * 8 x M3 16mm screws.
 * 8 x M3 20mm screws.
+* 2 x M3 10mm screws.
+* 1 x Makerbot Mechanical End Stop v.1.2.
 * 2 x 500 mm MGN15H rail and carriage 
 * 2 x [Y Carriage block] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Y-Carriage.stl)
 * 4 x [Mounting bracket for Y rail] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Rail_Bracket.stl)
@@ -45,6 +47,7 @@ Left and right upper profile have to be removed in order to complete these steps
 * Mount the M8 bolt with washers and ball bearings to Y-idler 1.
 * Repeat this for the other Y-idler.
 * Mount one Y idler block next to each Y carriage block, using 4 20mm M3 screws for each block. Use "Y idler2" on the left hand side and "Y Idler 3" on the right hand side.
+* Mount the endstop to "Y Idler 3", using two 10mm M3 screws.
 
 ![Y carriage block](http://www.timeexpander.com/wordpress/wp-content/uploads/P16.jpg)
 ![Left Y Idler](http://www.timeexpander.com/wordpress/wp-content/uploads/P17.jpg)
