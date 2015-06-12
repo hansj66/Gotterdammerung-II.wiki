@@ -1,6 +1,6 @@
 #Extruder and X Carriage
 
-##Parts (Generic power supplies)
+##Parts
 * 4 x 6 mm M3 screws.
 * 10 x 16 mm screws
 * 1 x 17HS15-1684S-PG5 (or equivalent) geared stepper motor.
@@ -12,7 +12,7 @@
 * 1 x [Belt clamp 4] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Clamp4.stl)
 
 
-##Steps (Generic power supplies)
+##Steps
 * Mount the printed X Carriage to the MGN15H carriage on the X-axis, using 4 5-6mm M3 screws.
 * Carefully remove two of the 5mm M3 screws on the front on the stepper motor.
 * Insert the stepper into the X carriage and insert two 16 mm screws instead of the 5 mm ones. Tighten the screws.
