@@ -56,12 +56,8 @@
 #Z stabilizing rods
 
 ##Parts
-* 4 x M8 500mm threaded rods.
 * 2 x OD 12 mm, L 500mm steel rods
 * 2 x LM12UU bearings
-* 4 x GT2 pulleys (8mm bore)
-* 1 x closed GT2 belt 1524mm. The length of this belt is not critical (-100mm / +200mm is probably ok).
-
 * 2 x [Middle Z axis guide] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-Axis-Guide-Middle.stl)
 
 ##Steps
