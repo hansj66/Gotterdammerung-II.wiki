@@ -8,8 +8,8 @@
 ## 6. [XY assembly - Rails] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly-(Rails))
 ## 7. [XY assembly - Stepper Motors and idlers] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly-(Stepper-Motors-and-Belt-Idlers))
 ## 8. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder-and-X-Carriage)
-## 9. [Towing chains]
-## 10. [Z assembly]
+## 9. [Z assembly] (https://github.com/hansj66/Gotterdammerung-II/wiki/Z-Assembly)
+## 10. [Towing chains]
 ## 11. [Heatbed]
 ## 12. [Hotend]
 ## 13. [Belts]
