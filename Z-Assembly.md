@@ -53,7 +53,7 @@
 
 ![Right](http://www.timeexpander.com/wordpress/wp-content/uploads/P42.jpg)
 
-#Z screws and stabilizing rods
+#Z stabilizing rods
 
 ##Parts
 * 4 x M8 500mm threaded rods.
