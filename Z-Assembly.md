@@ -28,3 +28,27 @@
 * Loosely mount one Z idler, one z axis guide and the Z stepper mount to the right middle aluminium profile. 
 
 ![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P39.jpg)
+
+#Upper Z Assembly 
+
+##Parts
+* 6 x M8 16 mm screws
+* 4 x OD 22 ID 8 H 7mm ball bearings
+* 1 x [upper Z axis guide 1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-Axis-Guide-Top_1.stl)
+* 1 x [upper Z axis guide 2] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-Axis-Guide-Top_2.stl)
+* 2 x [Upper Z idler 1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-idler-top-left.stl)
+* 2 x [Upper Z idler 2] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-idler-top-right.stl)
+
+##Steps
+* Insert a ball bearing into each of the 4 top Z idlers.
+* Insert a 16mm M8 bolt into each of the 2 Z axis guides.
+
+![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P40.jpg)
+
+* Loosely mount two Z idlers and one z axis guide to the left top aluminium profile. 
+
+![Left](http://www.timeexpander.com/wordpress/wp-content/uploads/P41.jpg)
+
+* Loosely mount two Z idlers and one z axis guide to the right top aluminium profile. 
+
+![Right](http://www.timeexpander.com/wordpress/wp-content/uploads/P42.jpg)
