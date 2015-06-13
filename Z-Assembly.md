@@ -1,4 +1,4 @@
-#Z Assembly
+#Lower Z Assembly 
 
 ##Parts
 * 12 x M8 16 mm screws
