@@ -52,3 +52,27 @@
 * Loosely mount two Z idlers and one z axis guide to the right top aluminium profile. 
 
 ![Right](http://www.timeexpander.com/wordpress/wp-content/uploads/P42.jpg)
+
+#Z screws and stabilizing rods
+
+##Parts
+* 4 x M8 500mm threaded rods.
+* 2 x OD 12 mm, L 500mm steel rods
+* 2 x LM12UU bearings
+* 4 x GT2 pulleys (8mm bore)
+* 1 x closed GT2 belt 1524mm. The length of this belt is not critical (-100mm / +200mm is probably ok).
+
+* 2 x [Middle Z axis guide] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-Axis-Guide-Middle.stl)
+
+##Steps
+* Insert a LM12UU bearing into each of the two z axis guides. 
+
+![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P43.jpg)
+
+* Position the lower upper z axis guides in the center of the aluminoum profiles. Tighten the M8 bolts in the _lower_ guides.
+* Align the upper z axis guides with the lower guides. Do not tighten the M8 bolts yet.
+* Slide a steel rod through the top guide, through the middle guide and into the lower guide. Repeat for the other side
+
+![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P44.jpg)
+
+
