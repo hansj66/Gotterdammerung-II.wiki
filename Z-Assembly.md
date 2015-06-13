@@ -71,4 +71,48 @@
 
 ![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P44.jpg)
 
+#Z screws 
+
+##Parts
+* 4 x M8 500mm threaded rods.
+* 8 x OD 22 ID 8 H 7mm Ball bearings
+* 2 x Ø12mm 410mm rods/tubes (Material is not critical as long as they do not flex. Carbon fiber, steel, etc)
+* 1 x closed GT2 belt 1524mm. The length of this belt is not critical (-100mm / +200mm is probably ok).
+* 4 x GT2 pulleys (8mm bore)
+* 4 x M8 nuts
+* 4 x M3 30 mm screws
+* 8 x M3 16 mm screws
+
+* 4 x [Z adjustment dial] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-dial.stl)
+* 4 x [Z adjustment block] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-block.stl)
+* 4 x [Z adjustment stabilizer] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-stabilizer.stl)
+
+
+##Steps
+* Mount az stabilizer to each of the z blocks, using two M3 16 mm screws for each.
+* Insert a M8 nut into each of the dials and use a vise to press fit them into the dials. 
+
+![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P45.jpg)
+
+* Move the lower Z idlers approx 12,5 cm from the center z axis guide and tighten the bolts. You can leave the z stepper mount. We'll use this later to tighten the Z belt.
+* Align the upper z axis guid and tighten the bolts. Do the same for the upper z idlers (We will have to adjust these later to ensure smooth travel of the print bed).
+
+![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P46.jpg)
+
+* Mount a GT2 pulley on each of the threaded rods. Let 5mm of the rod on one side of three of the rods and 10mm on the last one.
+
+![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P47.jpg)
+
+* Insert two ball bearings in each block. Slide the dial into the middel and insert the threaded rod. Spin these towards the top of the GT2 pulleys on each rod. Leave 20mm spacing and insert a M3 30mm screw to lock the dial in place.
+
+![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P48.jpg)
+
+* Connect two and two rod assemblies by inserting the 410mm rod into the z stabilizers.
+* Lay out the closed GT 2 belt in such a way that the z axis guides and z screws are inside the belt loop (You have to lift the z axis guides to do this)
+* Insert the threaded rods with the 5 mm spacing into the Z idlers and the one with the 10mm spacing into the shaft coupling on the z stepper. Tighten the set screws on the shaft coupling,
+
+![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P49.jpg)
+
+
+
 
