@@ -4,7 +4,7 @@
 ## 2. [Filament Rods](https://github.com/hansj66/Gotterdammerung-II/wiki/Filament-Rods)
 ## 3. [Power supplies and relay] (https://github.com/hansj66/Gotterdammerung-II/wiki/Power-supplies-and-relay)
 ## 4. [Display] (https://github.com/hansj66/Gotterdammerung-II/wiki/Display)
-## 5. [Electronics enclosure] (https://github.com/hansj66/Gotterdammerung-II/wiki/Electronics-Enclosure)
+## 5. [Electronics and Enclosure] (https://github.com/hansj66/Gotterdammerung-II/wiki/Electronics-Enclosure)
 ## 6. [XY assembly - Rails] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly-(Rails))
 ## 7. [XY assembly - Stepper Motors and idlers] (https://github.com/hansj66/Gotterdammerung-II/wiki/XY-Assembly-(Stepper-Motors-and-Belt-Idlers))
 ## 8. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder-and-X-Carriage)
