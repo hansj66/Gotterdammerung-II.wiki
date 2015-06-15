@@ -33,7 +33,7 @@
 
 ##Steps
 
-* Position the Rumboa board in the center of the enclosure and mark the position of the mounting holes with a Sharpie pen. Remove the board and drill M3/M4 sized holes in the bottom of the enclosure.
+* Position the Rumba board in the center of the enclosure and mark the position of the mounting holes with a Sharpie pen. Remove the board and drill M3/M4 sized holes in the bottom of the enclosure.
 * Remove the protective film over the dip switches under the stepper controllers
 
 ![Panels](http://www.timeexpander.com/wordpress/wp-content/uploads/P53.jpg)
