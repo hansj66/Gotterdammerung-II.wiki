@@ -8,7 +8,6 @@
 * 1 x 1m 10x10mm (internal) cable towing chain
 * 1 x 16mm M8 bolt
 * 1 x M8 T nut
-
 * 1 x [YT1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Y-Towing-Mount.stl)
 * 1 x [YT2] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Y-Towing-Mount-2.stl)
 
