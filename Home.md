@@ -11,7 +11,7 @@
 ## 9. [Z assembly] (https://github.com/hansj66/Gotterdammerung-II/wiki/Z-Assembly)
 ## 10. [Y Towing Chain]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Y-Towing-Chain)
 ## 11. [X Towing Chain]  (https://github.com/hansj66/Gotterdammerung-II/wiki/X-Towing-Chain)
-## 12. [Heatbed]
+## 12. [Heatbed]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Heatbed)
 ## 13. [Belts]
 ## 14. [Wiring]
 ## 15. [Configuring Marlin Firmware]
