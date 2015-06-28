@@ -10,6 +10,7 @@
 * 2m wiring ("decent" cross section / lamp wire)
 * 4 x 30 mm wood screws
 * Kapton tape
+* PVA glue / water solution
 
 ##Steps 
 
