@@ -10,7 +10,7 @@
 ## 8. [Extruder and X-Carriage] (https://github.com/hansj66/Gotterdammerung-II/wiki/Extruder-and-X-Carriage)
 ## 9. [Z assembly] (https://github.com/hansj66/Gotterdammerung-II/wiki/Z-Assembly)
 ## 10. [Y Towing Chain]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Y-Towing-Chain)
-## 11. [X Towing Chains]
+## 11. [X Towing Chain]  (https://github.com/hansj66/Gotterdammerung-II/wiki/X-Towing-Chain)
 ## 12. [Heatbed]
 ## 13. [Belts]
 ## 14. [Rumba board and stepper drivers]
