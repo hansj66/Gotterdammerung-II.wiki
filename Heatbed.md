@@ -9,7 +9,7 @@
 * 1 x 100kOhm thermistor (SMD)
 * 2m wiring ("decent" cross section / lamp wire)
 * 4 x 30 mm wood screws
-
+* Kapton tape
 
 ##Steps 
 
