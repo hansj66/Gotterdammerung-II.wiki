@@ -28,15 +28,12 @@ Left and right upper profile have to be removed in order to complete these steps
 * 8 x M3 25mm or 30mm screws.
 * 8 x M3 lock nuts.
 * 4 x M3 16mm screws.
-* 8 x M3 10mm screws.
 * 1 x 600 mm MGN15H rail and carriage.
 * 4 x 22mm OD, 8mm ID, 7mm H ball bearings.
 * 2 x [Y idler 1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Y-Idler1.stl)
 * 1 x [Y idler 2] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Y-Idler2.stl)
 * 1 x [Y idler 3] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Y-Idler3.stl)
 * 8 x [Washer 1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Washer1.stl)
-* 4 x [Towing chain supports] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/X-Towing-Chain-Support.stl)
-
 
 ##Steps 
 * Align the two Y carriages and place the 600mm rail in the slots in the Y carriage blocks
@@ -51,9 +48,7 @@ Left and right upper profile have to be removed in order to complete these steps
 * Mount the M8 bolt with washers and ball bearings to Y-idler 1.
 * Repeat this for the other Y-idler.
 * Mount the endstop to "Y Idler 3", using two 10mm M3 screws.
-* Mount the four towing chain supports under the X rail, using two 10mm M3 screws for each part.
 
 ![Y carriage block](http://www.timeexpander.com/wordpress/wp-content/uploads/P16.jpg)
 ![Left Y Idler](http://www.timeexpander.com/wordpress/wp-content/uploads/P17.jpg)
 ![Right Y Idler](http://www.timeexpander.com/wordpress/wp-content/uploads/P31.jpg)
-![TBD](http://www.timeexpander.com/wordpress/wp-content/uploads/P20.jpg)
