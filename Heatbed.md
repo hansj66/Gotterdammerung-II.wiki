@@ -15,5 +15,5 @@
 
 * TBD - work in progress...
 
-![X chain](http://www.timeexpander.com/wordpress/wp-content/uploads/P69.jpg)
+![Heatbed](http://www.timeexpander.com/wordpress/wp-content/uploads/P69.jpg)
 
