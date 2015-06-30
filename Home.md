@@ -12,7 +12,7 @@
 ## 10. [Y Towing Chain]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Y-Towing-Chain)
 ## 11. [X Towing Chain]  (https://github.com/hansj66/Gotterdammerung-II/wiki/X-Towing-Chain)
 ## 12. [Heatbed]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Heatbed)
-## 13. [Heatbed]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Y-and-Z-Endstops)
+## 13. [Y and Z Endstops]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Y-and-Z-Endstops)
 ## 14. [Belts]
 ## 15. [Wiring]
 ## 16. [Configuring Marlin Firmware]
