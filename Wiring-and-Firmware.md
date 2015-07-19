@@ -1,4 +1,4 @@
-#Y Wiring and Firmware
+#Wiring and Firmware
 
 At this point, you should probably print and have 20 - 30 cable clamps ready (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Cable_clamp.stl). 
 
