@@ -13,11 +13,10 @@
 ## 11. [X Towing Chain]  (https://github.com/hansj66/Gotterdammerung-II/wiki/X-Towing-Chain)
 ## 12. [Heatbed]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Heatbed)
 ## 13. [Y and Z Endstops]  (https://github.com/hansj66/Gotterdammerung-II/wiki/Y-and-Z-Endstops)
-## 14. [Belts]
-## 15. [Wiring]
-## 16. [Configuring Marlin Firmware]
-## 17. [Z-calibration]
-## 18. [Testing] (https://github.com/hansj66/Gotterdammerung-II/wiki/Testing)
-## 19. [First print] (https://github.com/hansj66/Gotterdammerung-II/wiki/Printing)
+## 14. [Wiring and Firmware] (https://github.com/hansj66/Gotterdammerung-II/wiki/Wiring-and-Firmware)
+## 15. [Z-calibration]
+## 16. [Testing] (https://github.com/hansj66/Gotterdammerung-II/wiki/Testing)
+## 17. [Belts]
+## 18. [First print] (https://github.com/hansj66/Gotterdammerung-II/wiki/Printing)
 
 (Work in progress. Stay tuned...)
