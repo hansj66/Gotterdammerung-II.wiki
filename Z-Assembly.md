@@ -80,8 +80,8 @@
 * 4 x GT2 pulleys (8mm bore)
 * 8 x M3 25 mm screws
 * 8 x M3 lock nuts
-* 4 x [Z1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-1.stl) or [Z1-M8] for M8 threaded rod ((https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-M8-1.stl)
-* 4 x [Z2] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-2.stl) or [Z2-M8] for M8 threaded rod ((https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-M8-2.stl)
+* 4 x [Z1] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-1.stl) or [Z1-M8] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-M8-1.stl) for M8 threaded rod 
+* 4 x [Z2] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-2.stl) or [Z2-M8] (https://github.com/hansj66/Gotterdammerung-II/blob/master/printed_parts/production/STL/Z-adjustment-M8-2.stl) for M8 threaded rod 
 
 
 ##Steps
@@ -102,6 +102,5 @@
 * Lay out the closed GT 2 belt in such a way that the z axis guides and z screws are inside the belt loop (You have to lift the z axis guides to do this)
 
 ![parts 1](http://www.timeexpander.com/wordpress/wp-content/uploads/P61.jpg)
-
 
 
