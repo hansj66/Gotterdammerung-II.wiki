@@ -1,8 +1,9 @@
+# Never leave your printer unattended ! In case of thermistor failure or SSR failure, this can result in thermal runaway and a fire.
+
+
 #Power Supplies
 _**WARNING: 120V/220V line current can be lethal**_. The generic power supply units are not intended as end consumer products. If you are not comfortable wiring these yourself, then use one or two ATX power supplies instead. 
 When using ATX supplies, keep in mind that they have to be enabled by grounding the PS_ON pin on the ATX connector. ATX supplies will work nicely, but you will not be able to run / accelerate the stepper motors as fast as with a 24V supply.
-
-# Never leave your printer unattended. In case of thermistor failure or SSR failure, this can result in a fire !
 
 ##Parts (Generic power supplies)
 * 1 x 24V 15A Generic power supply
