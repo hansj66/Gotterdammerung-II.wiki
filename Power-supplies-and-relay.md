@@ -1,4 +1,4 @@
-# Never leave your printer unattended ! A of thermistor failure or SSR failure will most likely result in thermal runaway and a fire.
+# Never leave your printer unattended ! A thermistor failure or SSR failure will most likely result in thermal runaway and a fire.
 
 
 #Power Supplies
