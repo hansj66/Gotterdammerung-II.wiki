@@ -1,5 +1,15 @@
 # Never leave your printer unattended ! A thermistor failure or SSR failure will most likely result in thermal runaway and a fire.
 
+and ...
+
+# Beware of counterfeit relays on eBay. They will fail well below the rating of the original product and may start a fire (http://canada.ul.com/safetyalerts/ul-warns-of-solid-state-relay-with-counterfeit-ul-recognition-mark-release-13pn-52/)
+
+Meltdown of counterfeit relay at 24V / 10A. This one failed _shut_, so the microcontroller was not able to cut power to the heat bed.
+
+![](http://www.timeexpander.com/wordpress/wp-content/uploads/SSR_a.jpg)
+
+![](http://www.timeexpander.com/wordpress/wp-content/uploads/SSR_b.jpg)
+
 
 #Power Supplies
 _**WARNING: 120V/220V line current can be lethal**_. The generic power supply units are not intended as end consumer products. If you are not comfortable wiring these yourself, then use one or two ATX power supplies instead. 
@@ -53,5 +63,3 @@ These brackets should be printed in a plastic that will not deform if the power 
  
 ##Steps
 * Mount the SSR with the two bolts through the relay brackets in the left upper track on the bottom left aluminium profile.
-
-![SSR](http://www.timeexpander.com/wordpress/wp-content/uploads/P13a.jpg)
