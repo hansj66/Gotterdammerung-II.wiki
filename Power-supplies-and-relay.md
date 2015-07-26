@@ -2,7 +2,8 @@
 
 and ...
 
-## Beware of counterfeit relays on eBay. They will fail well below the rating of the original product and may start a fire (http://canada.ul.com/safetyalerts/ul-warns-of-solid-state-relay-with-counterfeit-ul-recognition-mark-release-13pn-52/)
+## Beware of counterfeit relays on eBay. They will fail well below the rating of the original product and will start a fire if the power is not disconnected.
+(http://canada.ul.com/safetyalerts/ul-warns-of-solid-state-relay-with-counterfeit-ul-recognition-mark-release-13pn-52/)
 
 Meltdown of counterfeit relay at 24V / 10A. This one failed _shut_, so the microcontroller was not able to cut power to the heat bed.
 
