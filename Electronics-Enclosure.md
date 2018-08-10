@@ -43,7 +43,7 @@
 
 ![Panels](http://www.timeexpander.com/wordpress/wp-content/uploads/P54.jpg)
 
-* Attach a heatsink to the heatpad on the underside of the DRV8825 board (Do not attach it to the top of the IC). 
+* Attach a heatsink to the heatpad on the underside of the DRV8825 board (Do not attach it to the top of the IC - _Or do attach to the top: See http://forum.arduino.cc/index.php?topic=283957.0 for why some people think both sides are OK._). 
 
 ![Panels](http://www.timeexpander.com/wordpress/wp-content/uploads/P55.jpg)
 
